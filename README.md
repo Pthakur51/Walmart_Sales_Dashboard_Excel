@@ -25,7 +25,7 @@ This project is an interactive Walmart Sales Dashboard built in Microsoft Excel 
 
 ## Dashboard Preview
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Project Files
 

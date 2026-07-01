@@ -31,7 +31,7 @@ This project is an interactive Walmart Sales Dashboard built in Microsoft Excel 
 
 - Walmart_Sales_Dashboard.xlsx
 - README.md
-- screenshots/
+- pictures
 
 ## Key Insights
 
